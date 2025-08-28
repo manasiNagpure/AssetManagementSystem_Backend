@@ -1,0 +1,37 @@
+2025-08-09 15:35:39,144 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Register endpoint called for username: pranal
+2025-08-09 15:35:39,160 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Register called for username=pranal
+2025-08-09 15:35:41,845 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Registration successful
+2025-08-09 15:35:41,859 [.NET TP Worker] INFO AssetManagementSystem.Services.TokenService - Generating token for 
+2025-08-09 15:35:41,907 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - User registered: pranal
+2025-08-09 15:36:16,977 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Login endpoint called for username: pranal
+2025-08-09 15:36:16,984 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Login attempt for username=pranal
+2025-08-09 15:36:17,106 [.NET TP Worker] INFO AssetManagementSystem.Services.TokenService - Generating token for pranal
+2025-08-09 15:36:17,108 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Login successful
+2025-08-09 15:36:17,109 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Login successful for: pranal
+2025-08-11 14:46:43,312 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Login endpoint called for username: saloni
+2025-08-11 14:46:43,320 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Login attempt for username=saloni
+2025-08-11 14:46:43,322 [.NET TP Worker] INFO AssetManagementSystem.Repositories.UserRepository - Getting user by id: saloni
+2025-08-11 14:46:44,819 [.NET TP Worker] WARN AssetManagementSystem.Services.AuthService - Username not found
+2025-08-11 14:46:44,932 [.NET TP Worker] ERROR AssetManagementSystem.Services.AuthService - Error in Login
+System.Exception: Invalid username or password.
+   at AssetManagementSystem.Services.AuthService.Login(LoginRequestDTO request) in C:\Users\manna\Source\Repos\AssetManagementSystem\AssetManagementSystem\Services\AuthService.cs:line 89
+2025-08-11 14:46:45,045 [.NET TP Worker] WARN AssetManagementSystem.Controllers.AuthController - Login failed for saloni
+System.Exception: Invalid username or password.
+   at AssetManagementSystem.Services.AuthService.Login(LoginRequestDTO request) in C:\Users\manna\Source\Repos\AssetManagementSystem\AssetManagementSystem\Services\AuthService.cs:line 89
+   at AssetManagementSystem.Controllers.AuthController.Login(LoginRequestDTO request) in C:\Users\manna\Source\Repos\AssetManagementSystem\AssetManagementSystem\Controllers\AuthController.cs:line 49
+2025-08-12 15:39:22,843 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Login endpoint called for username: rakesh
+2025-08-12 15:39:22,855 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Login attempt for username=rakesh
+2025-08-12 15:39:22,858 [.NET TP Worker] INFO AssetManagementSystem.Repositories.UserRepository - Getting user by id: rakesh
+2025-08-12 15:39:24,428 [.NET TP Worker] INFO AssetManagementSystem.Services.TokenService - Generating token for rakesh
+2025-08-12 15:39:24,437 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Login successful
+2025-08-12 15:39:24,438 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Login successful for: rakesh
+2025-08-12 15:39:48,297 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AssetAllocationController - GetAllocations page=1, size=10
+2025-08-12 15:39:48,305 [.NET TP Worker] INFO AssetManagementSystem.Services.AssetAllocationService - Fetching allocations: page=1, size=10
+2025-08-12 15:40:06,483 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AssetController - GetAssets page=1, size=10
+2025-08-12 15:40:06,485 [.NET TP Worker] INFO AssetManagementSystem.Services.AssetService - Fetching assets: page=1, size=10
+2025-08-12 15:40:52,566 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Login endpoint called for username: rakesh
+2025-08-12 15:40:52,567 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Login attempt for username=rakesh
+2025-08-12 15:40:52,568 [.NET TP Worker] INFO AssetManagementSystem.Repositories.UserRepository - Getting user by id: rakesh
+2025-08-12 15:40:52,592 [.NET TP Worker] INFO AssetManagementSystem.Services.TokenService - Generating token for rakesh
+2025-08-12 15:40:52,595 [.NET TP Worker] INFO AssetManagementSystem.Services.AuthService - Login successful
+2025-08-12 15:40:52,595 [.NET TP Worker] INFO AssetManagementSystem.Controllers.AuthController - Login successful for: rakesh
